@@ -1,3 +1,5 @@
+> **This repository has moved** to [damoneycash/trading-lab/tree/main/market-analysis](https://github.com/damoneycash/trading-lab/tree/main/market-analysis) and is archived.
+
 
 
 # 📊 Investment & Trading Decision Toolkit
